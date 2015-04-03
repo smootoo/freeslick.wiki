@@ -42,9 +42,9 @@ and you should be able to start MSSQL by starting the virtual machine
 VBoxManage startvm --type headless MSSQL
 ```
 
-To run the tests, bring up the MSSQL virtual image and then use docker
-to build and test your branch, e.g. to test `fommil`'s `master`
-branch, type:
+To run the tests, bring up the MSSQL virtual image and then `sbt it:test` should work!
+
+You can also use docker to test arbitrary branches of freeslick (this is useful when reviewing Pull Requests), e.g. to test `fommil`'s `master` branch, type:
 
 ```bash
 docker run -it --rm --net host fommil/freeslick /root/ci.sh fommil master
