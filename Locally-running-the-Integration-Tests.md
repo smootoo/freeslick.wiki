@@ -1,8 +1,6 @@
 The docker image itself is private, because it contains a virtual
 image of Windows XP. If you are planning on contributing to FreeSlick,
-send a request **with your `docker.io` username** to [`fommil`](https://github.com/fommil) to get access on docker hub and install [virtualbox](https://www.virtualbox.org/).
-
-You can also [build your own](https://github.com/fommil/freeslick/tree/docker-base).
+send a request **with your Docker Hub username** to [`fommil`](https://github.com/fommil) to get access, and install [virtualbox](https://www.virtualbox.org/). You can also [build your own freeslick docker image](https://github.com/fommil/freeslick/tree/docker-base).
 
 When granted permissions, login to docker hub and download the FreeSlick docker image:
 
